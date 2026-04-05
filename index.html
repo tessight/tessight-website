@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tessight - Professional Test & Measurement Instruments</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif}
+        body{color:#1a1a1a;line-height:1.6}
+        .container{width:100%;max-width:1200px;margin:0 auto;padding:0 20px}
+        nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,0.95);backdrop-filter:blur(10px);border-bottom:1px solid #e5e5e5}
+        nav .container{display:flex;align-items:center;justify-content:space-between;height:80px}
+        .logo{font-size:24px;font-weight:700;color:#0066CC;text-decoration:none}
+        .logo-sub{font-size:11px;color:#666;margin-top:2px}
+        .nav-links{display:flex;gap:32px}
+        .nav-links a{color:#1a1a1a;text-decoration:none;font-weight:500}
+        .nav-links a:hover{color:#0066CC}
+        .nav-btn{background:#0066CC;color:white;padding:10px 24px;border-radius:8px;text-decoration:none;font-weight:500}
+        .hero{min-height:100vh;display:flex;align-items:center;background:linear-gradient(135deg,#f5f5f5 0%,#fff 50%,#f0f7ff 100%);padding:140px 0 80px}
+        .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+        .hero-badge{display:inline-flex;align-items:center;gap:8px;background:#0066CC10;color:#0066CC;padding:8px 16px;border-radius:20px;font-size:14px;font-weight:500;margin-bottom:24px}
+        .hero h1{font-size:52px;font-weight:700;line-height:1.15;margin-bottom:20px;color:#1a1a1a}
+        .hero h1 span{color:#0066CC}
+        .hero-desc{font-size:16px;color:#666;margin-bottom:32px;max-width:500px}
+        .hero-btns{display:flex;gap:16px}
+        .btn-primary{background:#0066CC;color:white;padding:14px 32px;border-radius:8px;text-decoration:none;font-weight:500;display:inline-flex;align-items:center;gap:8px}
+        .btn-secondary{border:2px solid #1a1a1a;color:#1a1a1a;padding:14px 32px;border-radius:8px;text-decoration:none;font-weight:500}
+        .product-card-small{background:white;border-radius:16px;padding:20px;box-shadow:0 4px 20px rgba(0,0,0,0.08);margin-bottom:16px;display:flex;align-items:center;gap:16px}
+        .product-icon{width:80px;height:64px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+        .product-tag{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:4px}
+        section{padding:80px 0}
+        .section-title{text-align:center;margin-bottom:60px}
+        .section-title span{display:inline-block;background:#0066CC10;color:#0066CC;padding:8px 16px;border-radius:20px;font-size:14px;font-weight:500;margin-bottom:16px}
+        .section-title h2{font-size:40px;font-weight:700;margin-bottom:16px}
+        .cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+        .cat-card{background:white;border:1px solid #e5e5e5;border-radius:16px;padding:28px}
+        .cat-card:hover{border-color:#0066CC30;box-shadow:0 8px 30px rgba(0,0,0,0.12)}
+        .cat-icon{width:56px;height:56px;background:#0066CC10;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;font-size:28px}
+        .about{background:#f5f5f5}
+        .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+        .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:60px;padding-top:40px;border-top:1px solid #e5e5e5}
+        .stat{text-align:center}
+        .stat-value{font-size:36px;font-weight:700;color:#0066CC}
+        footer{background:#1a1a1a;color:white;padding:60px 0 30px}
+        .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
+        .footer-brand p{color:#999;margin:8px 0;font-size:14px}
+        .footer-brand .company{color:#0066CC;font-size:12px;margin-bottom:12px}
+        .footer h4{font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;margin-bottom:20px}
+        .footer-links{list-style:none}
+        .footer-links li{margin-bottom:12px}
+        .footer-links a{color:#999;text-decoration:none;font-size:14px}
+        .footer-links a:hover{color:#0066CC}
+        .coming-soon{background:rgba(255,255,255,0.05);border-radius:12px;padding:20px;margin-top:20px}
+        @media(max-width:768px){.hero-grid,.about-grid{grid-template-columns:1fr}.hero h1{font-size:36px}.nav-links{display:none}}
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="#" class="logo">
+                <div>Tessight</div>
+                <div class="logo-sub">a company of Future Hover (HK) International Ltd.</div>
+            </a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="#contact" class="nav-btn">Get Quote</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <div class="hero-badge"><span>●</span> Siglent Authorized Distributor</div>
+                    <h1>Professional <span>Test & Measurement</span> Instruments</h1>
+                    <p class="hero-desc">Tessight is a subsidiary of Future Hover (HK) International Ltd., serving as the official authorized distributor of Siglent in Southeast Asia.</p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn-primary">Explore Products →</a>
+                        <a href="#contact" class="btn-secondary">Contact Us</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="product-card-small">
+                        <div class="product-icon" style="background:linear-gradient(135deg,#0066CC20,#0066CC05)">
+                            <svg viewBox="0 0 60 45" width="60" height="45"><rect x="5" y="8" width="50" height="30" rx="4" fill="#2a2a2a"/><rect x="10" y="13" width="30" height="20" rx="2" fill="#1a1a1a" stroke="#0066CC" stroke-width="1.5"/><path d="M13 22 Q20 15, 27 22 T42 21" stroke="#00ff00" stroke-width="1.5" fill="none"/></svg>
+                        </div>
+                        <div>
+                            <p class="product-tag" style="color:#0066CC">FLAGSHIP OSCILLOSCOPE</p>
+                            <p style="font-weight:700">SDS7000A Series</p>
+                            <p style="font-size:12px;color:#666">Up to 8 GHz • 20 GSa/s</p>
+                        </div>
+                    </div>
+                    <div class="product-card-small">
+                        <div class="product-icon" style="background:linear-gradient(135deg,#8B5CF620,#8B5CF605)">
+                            <svg viewBox="0 0 60 45" width="60" height="45"><rect x="5" y="8" width="50" height="30" rx="4" fill="#2a2a2a"/><rect x="10" y="13" width="30" height="20" rx="2" fill="#1a1a1a" stroke="#8B5CF6" stroke-width="1.5"/><path d="M13 22 L20 17 L27 27 L34 14 L41 24" stroke="#8B5CF6" stroke-width="1.5" fill="none"/></svg>
+                        </div>
+                        <div>
+                            <p class="product-tag" style="color:#8B5CF6">FLAGSHIP RF GENERATOR</p>
+                            <p style="font-weight:700">SSG6000A Series</p>
+                            <p style="font-size:12px;color:#666">100 kHz - 40 GHz</p>
+                        </div>
+                    </div>
+                    <div class="product-card-small">
+                        <div class="product-icon" style="background:linear-gradient(135deg,#10B98120,#10B98105)">
+                            <svg viewBox="0 0 60 45" width="60" height="45"><rect x="5" y="8" width="50" height="30" rx="4" fill="#2a2a2a"/><rect x="10" y="13" width="30" height="20" rx="2" fill="#1a1a1a" stroke="#10B981" stroke-width="1.5"/><circle cx="25" cy="23" r="6" stroke="#10B981" stroke-width="1.5" fill="none"/><path d="M25 17 L25 23 L30 23" stroke="#10B981" stroke-width="1.5"/></svg>
+                        </div>
+                        <div>
+                            <p class="product-tag" style="color:#10B981">FLAGSHIP VNA</p>
+                            <p style="font-weight:700">SNA6000A Series</p>
+                            <p style="font-size:12px;color:#666">100 kHz - 26.5 GHz</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products">
+        <div class="container">
+            <div class="section-title">
+                <span>Product Categories</span>
+                <h2>Explore Our Product Range</h2>
+                <p style="color:#666">From oscilloscopes to RF instruments, we offer comprehensive test and measurement solutions.</p>
+            </div>
+            <div class="cat-grid">
+                <div class="cat-card">
+                    <div class="cat-icon">📊</div>
+                    <h3>Digital Oscilloscopes</h3>
+                    <p style="color:#666;font-size:14px;margin-bottom:16px">High-performance digital storage oscilloscopes with bandwidth from 50 MHz to 8 GHz</p>
+                    <span style="font-size:13px;color:#999">6 series</span>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon">〰️</div>
+                    <h3>Waveform Generators</h3>
+                    <p style="color:#666;font-size:14px;margin-bottom:16px">Arbitrary waveform generators with advanced DDS technology</p>
+                    <span style="font-size:13px;color:#999">3 series</span>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon">📡</div>
+                    <h3>Spectrum Analyzers</h3>
+                    <p style="color:#666;font-size:14px;margin-bottom:16px">RF spectrum analyzers with frequency range up to 26.5 GHz</p>
+                    <span style="font-size:13px;color:#999">3 series</span>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon">🌐</div>
+                    <h3>Vector Network Analyzers</h3>
+                    <p style="color:#666;font-size:14px;margin-bottom:16px">High-performance VNAs for RF component characterization</p>
+                    <span style="font-size:13px;color:#999">3 series</span>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon">🔋</div>
+                    <h3>DC Power Supplies</h3>
+                    <p style="color:#666;font-size:14px;margin-bottom:16px">Programmable DC power supplies and source measure units</p>
+                    <span style="font-size:13px;color:#999">3 series</span>
+                </div>
+                <div class="cat-card">
+                    <div class="cat-icon">📱</div>
+                    <h3>RF Generators</h3>
+                    <p style="color:#666;font-size:14px;margin-bottom:16px">RF signal generators up to 40 GHz</p>
+                    <span style="font-size:13px;color:#999">3 series</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div>
+                    <span style="display:inline-block;background:#0066CC10;color:#0066CC;padding:8px 16px;border-radius:20px;font-size:14px;font-weight:500;margin-bottom:16px">About Tessight</span>
+                    <h2 style="font-size:36px;font-weight:700;margin-bottom:20px">Your Trusted Partner for <span style="color:#0066CC">Test & Measurement</span></h2>
+                    <p style="color:#666;margin-bottom:16px">Tessight is a subsidiary of <strong>Future Hover (HK) International Ltd.</strong>, and serves as the official authorized distributor of Siglent Technologies in Southeast Asia.</p>
+                    <p style="color:#666;margin-bottom:24px">Our primary coverage area includes Thailand, Vietnam, Malaysia, and the Philippines. With our headquarters in Hong Kong, we provide prompt support throughout the region.</p>
+                    <a href="#contact" class="btn-primary">Learn More →</a>
+                </div>
+                <div style="background:white;border-radius:20px;padding:40px;text-align:center;box-shadow:0 4px 20px rgba(0,0,0,0.08)">
+                    <div style="font-size:64px;margin-bottom:20px">🏢</div>
+                    <h3 style="margin-bottom:8px">Future Hover (HK) International Ltd.</h3>
+                    <p style="color:#666">Headquarters - Hong Kong</p>
+                </div>
+            </div>
+            <div class="stats">
+                <div class="stat"><div class="stat-value">4+</div><div style="font-size:14px;color:#666;margin-top:4px">Countries Served</div></div>
+                <div class="stat"><div class="stat-value">100%</div><div style="font-size:14px;color:#666;margin-top:4px">Authorized</div></div>
+                <div class="stat"><div class="stat-value">500+</div><div style="font-size:14px;color:#666;margin-top:4px">Happy Customers</div></div>
+                <div class="stat"><div class="stat-value">9</div><div style="font-size:14px;color:#666;margin-top:4px">Product Categories</div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" style="background:#f5f5f5;padding:80px 0">
+        <div class="container">
+            <div class="section-title">
+                <span>Contact Us</span>
+                <h2>Get in Touch</h2>
+                <p style="color:#666">Have questions about our products? We're here to help.</p>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:900px;margin:0 auto 60px">
+                <div style="background:white;border-radius:16px;padding:28px;border:1px solid #e5e5e5">
+                    <div style="width:48px;height:48px;background:#0066CC10;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:24px">✉️</div>
+                    <h3 style="font-size:16px;font-weight:600;margin-bottom:8px">Sales Inquiry</h3>
+                    <p style="font-size:14px;color:#666;margin-bottom:8px">For product pricing</p>
+                    <p style="font-size:13px;color:#0066CC;font-weight:500">sales@tessight.com</p>
+                </div>
+                <div style="background:white;border-radius:16px;padding:28px;border:1px solid #e5e5e5">
+                    <div style="width:48px;height:48px;background:#00aa4410;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:24px">📞</div>
+                    <h3 style="font-size:16px;font-weight:600;margin-bottom:8px">Contact Us</h3>
+                    <p style="font-size:14px;color:#666;margin-bottom:8px">Future Hover (HK)</p>
+                    <p style="font-size:13px;color:#0066CC;font-weight:500">+86-755-83555268</p>
+                </div>
+                <div style="background:white;border-radius:16px;padding:28px;border:1px solid #e5e5e5">
+                    <div style="width:48px;height:48px;background:#8800cc10;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:24px">📍</div>
+                    <h3 style="font-size:16px;font-weight:600;margin-bottom:8px">Headquarters</h3>
+                    <p style="font-size:14px;color:#666;margin-bottom:8px">Hong Kong</p>
+                    <p style="font-size:13px;color:#0066CC;font-weight:500">R1007, 10/F, HK Commercial Center</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3 style="font-size:24px">Tessight</h3>
+                    <p class="company">a company of Future Hover (HK) International Ltd.</p>
+                    <p>Your trusted authorized distributor of Siglent test and measurement instruments in Southeast Asia.</p>
+                    <div style="margin-top:16px;font-size:14px;color:#ccc;line-height:2">
+                        <div>✉️ sales@tessight.com</div>
+                        <div>📞 +86-755-83555268</div>
+                        <div>📍 R1007, 10/F, HK Commercial Center MSC3122, Fa Yuen Street, Kowloon, Hong Kong</div>
+                    </div>
+                </div>
+                <div>
+                    <h4>Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Digital Oscilloscopes</a></li>
+                        <li><a href="#">Waveform Generators</a></li>
+                        <li><a href="#">Spectrum Analyzers</a></li>
+                        <li><a href="#">DC Power Supplies</a></li>
+                        <li><a href="#">RF Generators</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Service Regions</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Thailand</a></li>
+                        <li><a href="#">Vietnam</a></li>
+                        <li><a href="#">Malaysia</a></li>
+                        <li><a href="#">Philippines</a></li>
+                    </ul>
+                    <div class="coming-soon">
+                        <div style="font-size:11px;color:#666;text-transform:uppercase;letter-spacing:0.5px">Coming Soon</div>
+                        <p style="font-size:14px;font-weight:500;margin-top:4px">Online Store</p>
+                    </div>
+                </div>
+            </div>
+            <div style="border-top:1px solid #333;padding-top:30px;display:flex;justify-content:space-between;color:#666;font-size:14px">
+                <p>© 2025 Tessight. All rights reserved.</p>
+                <p>Authorized Distributor of <span style="color:#0066CC">Siglent Technologies</span></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
